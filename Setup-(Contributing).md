@@ -21,6 +21,23 @@ On the section when clicked it opens up a new panel with the information on down
 
 ![image](https://github.com/VerzatileDevOrg/Programming_HandBook/assets/47317248/7226f383-a489-4455-80fb-94d80b32d0d8)
 
+Github Desktop
+---
+
+Downloading through `github Desktop` you will first need to download the following:
+1. [Github Desktop Application Download](https://desktop.github.com/).
+2. [Git Version Control Download](https://git-scm.com/).
+
+Using Github Desktop:
+1. When both of them are downloaded, please restart the computer for `git` version control to take an effect.
+2. Returning, you are required to sing in within `github desktop`.
+3. Once `signed in`, go back to the `forked repository` and select `code` -> `open with github desktop` on which you are prompted with the repository with a `name` you forked and a `location` on where you wish to place it.
+4. When the repository is placed you can begin the development and bring new changes to the forked repository which can be committed through `github desktop`.
+
+Please Note:
+1. Upon making changes you can locate to the `browser version of the forked repository`, which shows either to `sync` the repository or open a `pull request`.
+2. It is mandatory to first sync up the fork before opening a pull request to the main repository, otherwise the request will be denied.
+
 Cmd
 ----
 
