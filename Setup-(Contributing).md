@@ -54,4 +54,26 @@ To contribute reference it in the main repository [Main repository](https://gith
 
 Once the reference has been posted return back to the `forked repository` available on `your github repositories` commit the followed up changes and add a `pull-request`, which will be looked by one of our maintainers upon which you are requested to make further changes, it is pushed or the following will be rejected.
 
+
+Editing by an IDE
+---
+
+The following project utilizes " Visual Studio Code " to edit and modify the features of the website.
+
+To get started with the following:
+
+1. Download [Visual Studio Code](https://code.visualstudio.com/)
+2. Open VSC and on top right choose `file` -> `Open folder` -> and locate the repository you downloaded and open it.
+3. Now you should see the project in full with all the available files, though you are now required to download extension to maximize and make changes to the project by seeing the changes.
+4. You Require: 
+   - HTML & Css Support
+   - Python
+   - .NET Install Tool
+
+   Optional (To see the edited file with a preview):
+   - Live Preview
+   - Live Server
+
+5. Once these have been enabled you can begin your journey to contribute to the Open Source.
+
 Thank you for taking the time to contribute and take an interest in the Open Source Project!
