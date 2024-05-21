@@ -26,6 +26,8 @@
    * [has Children](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#has_children-false-or-true)
    * [Parent](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#parent-name-of-the-md-file)
    * [Grand Parent](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#grand_parent-base-foldernewfoldercurrentfile)
+   * [Search exclude](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#search_exclude-true--false)
+   * [Nav exclude](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#nav_exclude-true--false)
    * [Publishing](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#publishing)
 
 [Collections](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections)
