@@ -30,8 +30,8 @@ Available:
 
 **title:** (Add your own title)
 
-   * This modifies the Page title within the browser
-   * Linked with the use of ` {{ page.title }} `, which shows the title: .. on the page before content.
+     * This modifies the Page title within the browser
+     * Linked with the use of ` {{ page.title }} `, which shows the title: .. on the page before content.
    
      Example:
 
@@ -51,8 +51,8 @@ Available:
 
 **nav_order:** (Can be 1 to 100)
 
-   * Changes the order within the folder that the current file sits in and showns to the main website navigation bar.
-   * The following should be at ` 1 ` if the purpose is to order them on the base of an alphabetical ordering.
+     * Changes the order within the folder that the current file sits in and showns to the main website navigation bar.
+      * The following should be at ` 1 ` if the purpose is to order them on the base of an alphabetical ordering.
 
      - If any other it will be ordered on the basis of the number such as ` 5 ` would position itself on the 5th spot within the navigation bar on the left.
 
@@ -60,24 +60,37 @@ Available:
 
 **has_children:** (False or True)
 
-   * Enable the following if the following content has a child and the `grand_parent` and `parent` is enabled to the ones before the current one it sits in.
-   * Folder, folder.md, SecondFolder, secondfolder.md
+     * Enable the following if the following content has a child and the `grand_parent` and `parent` is enabled to the ones before the current one it sits in.
+     * Folder, folder.md, SecondFolder, secondfolder.md
 
 <br> 
 
 **parent:** (Name of the `.md` file 
 
-   * An example `VersionControl.md` would reference it as `Version Control`, this lists the content into the navigation panel.
+     * An example `VersionControl.md` would reference it as `Version Control`, this lists the content into the navigation panel.
 
 <br> 
 
 **grand_parent:** (Base folder/NewFolder/CurrentFile)
 
-   * An example ` ConstantPointerToConstant.md ` is located within `c++` folder that itself is part of the `Language` folder.
-   * This makes `Language` to be the grandparent to the current child.
-   * This makes `c++` to be the parent of the current child.
+     * An example ` ConstantPointerToConstant.md ` is located within `c++` folder that itself is part of the `Language` folder.
+     * This makes `Language` to be the grandparent to the current child.
+     * This makes `c++` to be the parent of the current child.
 
    Note:
    - Please use these carefully and test them locally!
    - Grand Grand Parent (Currently not available). Referenced in issue https://github.com/VerzatileDevOrg/Programming_HandBook/issues/61
+
+<br> 
+
+When publishing a new resource and writing the page yourself please remember to use the following statement at the bottom of the page:
+
+
+```
+---
+
+#### Author: Your Name
+#### Published: Date Published DD/MM/YY
+
+```
 
