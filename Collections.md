@@ -13,6 +13,7 @@
 
 Read more about it here and examples [Collections Reference](https://github.com/VerzatileDevOrg/Programming_HandBook/blob/b66d67784b721d86e02144c3ba86e893a8d8b92d/_sass/custom/collections.scss)
 
+<br>
 
 ## How to use:
 
@@ -23,8 +24,9 @@ Read more about it here and examples [Collections Reference](https://github.com/
    * Each collection tag uses `{:  }` and to reference the tag use ` .tagname `.
    * To keep the collection going do not use more than one new code line, but rather use `<br>` to provide more spacing within the collection panel.
 
+<br>
 
-   Example:
+## Example:
    
    ![image](https://github.com/VerzatileDevOrg/Programming_HandBook/assets/47317248/013e4f27-979c-4a85-8fd8-60814394e025)
 
