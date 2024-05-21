@@ -28,3 +28,10 @@
    * [Grand Parent](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#grand_parent-base-foldernewfoldercurrentfile)
    * [Publishing](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#publishing)
 
+[Collections](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections)
+
+   * [Available Tags](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections#collection-tags-available)
+   * [How to Use](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections#how-to-use)
+   * [Example](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections#example)
+
+<br>
