@@ -13,5 +13,5 @@ In order to start Contributing please do the following:
 - [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)) (Visual Studio Code)
 - [Page Setup & Information](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information)
 - [Collection Tags](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections)
-- Limitations
+- [Limitations](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Limitations)
 
