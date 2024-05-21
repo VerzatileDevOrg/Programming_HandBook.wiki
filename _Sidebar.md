@@ -11,3 +11,8 @@
    * [Editing by an IDE (Visual Studio Code)](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Setup-For-Editing#editing-by-an-ide-visual-studio-code)
 
 [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC))
+
+   * [Run the Website locally](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#versions-to-run-the-site-locally-and-correctly)
+   * [Editing Style of Site / Page](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#editing-the-style-of-the-page-or-the-site-required)
+   * [Visualize website in a Browser](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#see-the-files-as-seen-on-the-main-website-optional)
+
