@@ -12,6 +12,6 @@ In order to start Contributing please do the following:
 - [Setup](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Setup-For-Editing) (Downloading and Base setup to open project).
 - [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)) (Visual Studio Code)
 - [Page Setup & Information](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information)
-- Writing new Pages
+- Collection Tags
 - Limitations
 
