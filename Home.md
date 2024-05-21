@@ -7,7 +7,7 @@ Welcome to the Programming_HandBook wiki!
 
 <br>
 
-In order to start Contributing please do the following:
+To Contribute please read the following:
 
 - [Setup](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Setup-For-Editing) (Downloading and Base setup to open project).
 - [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)) (Visual Studio Code)
@@ -15,3 +15,8 @@ In order to start Contributing please do the following:
 - [Collection Tags](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Collections)
 - [Limitations](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Limitations)
 
+<br>
+
+If any questions arise or wish to join the community Discord join [Here](https://discord.gg/yzDqzSgase)
+
+<br>
