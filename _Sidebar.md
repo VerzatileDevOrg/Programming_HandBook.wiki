@@ -16,3 +16,15 @@
    * [Editing Style of Site / Page](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#editing-the-style-of-the-page-or-the-site-required)
    * [Visualize website in a Browser](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#see-the-files-as-seen-on-the-main-website-optional)
 
+
+[Page Setup & Information](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information)
+
+   * [Setup](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#setup)
+   * [Layout](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#layout-default)
+   * [Title](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#layout-default)
+   * [Nav Order](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#nav_order-can-be-1-to-100)
+   * [has Children](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#has_children-false-or-true)
+   * [Parent](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#parent-name-of-the-md-file)
+   * [Grand Parent](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#grand_parent-base-foldernewfoldercurrentfile)
+   * [Publishing](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information#publishing)
+
