@@ -1,4 +1,6 @@
-## Welcome to the Programming_HandBook wiki!
+<br>
+
+Welcome to the Programming_HandBook wiki!
 
 <br>
 
