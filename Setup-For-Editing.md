@@ -1,5 +1,7 @@
 ## Fork the Repositroy
 
+<br>
+
 To get the latest version of the documentation site, take a look at the following link: [Latest Version.](https://github.com/VerzatileDevOrg/Programming_HandBook)
 
 <br>
@@ -13,6 +15,8 @@ To get the latest version of the documentation site, take a look at the followin
 <br>
 
 ## Clone the Repository
+
+<br>
 
 1. Navigate to the forked repository on your GitHub account.
 
@@ -36,6 +40,8 @@ To get the latest version of the documentation site, take a look at the followin
 
 
 ## Github Desktop
+
+<br>
 
 1. Download and install the following:
 
@@ -66,6 +72,8 @@ Note:
 
 ## Using Command Line (CMD)
 
+<br>
+
 1. Download and install [Git](https://git-scm.com/)
 2. Open CMD from your desktop search bar.
 3. Use the cd (change directory) command to navigate to your desired download location. 
@@ -86,6 +94,8 @@ Note:
 
 ## Contributing to the Main Repository
 
+<br>
+
 1. Reference your contribution in the [Main repository](https://github.com/VerzatileDevOrg/Programming_HandBook) as an [Issue](https://github.com/VerzatileDevOrg/Programming_HandBook/issues) selecting `feature request` or reporting any mistakes from the list of templates given.
 2. Go back to your forked repository, commit the changes, and create a pull request. Maintainers will review your pull request and may request further changes or approve it.
 
@@ -93,10 +103,7 @@ Note:
 
 ## Editing by an IDE (Visual Studio Code)
 
-
-The following project utilizes " Visual Studio Code " to edit and modify the features of the website.
-
-To get started with the following:
+<br>
 
 1. Download and install [Visual Studio Code](https://code.visualstudio.com/)
 2. Open Visual Studio Code, select File -> Open Folder, and locate the downloaded repository.
@@ -114,6 +121,6 @@ To get started with the following:
 4. After setting up, you can begin contributing to the project.
 
 <br>
-
+<br>
 
 Thank you for contributing to the Open Source Project! Your efforts are greatly appreciated.
