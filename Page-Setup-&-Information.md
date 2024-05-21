@@ -80,7 +80,17 @@ has_children: false
    - Please use these carefully and test them locally!
    - Grand Grand Parent (Currently not available). Referenced in issue https://github.com/VerzatileDevOrg/Programming_HandBook/issues/61
 
+## **search_exclude:** (True / False)
+
+   * The following stops the pages content showing up in the search bar if enabled as `true` by default its `false`.
+
 <br> 
+
+## **nav_exclude:** (True / False)
+
+   * The following stops the section showing up within the navigation bar on the left side of the page.
+
+<br>
 
 ## Publishing:
 
