@@ -1,8 +1,8 @@
-The following Repository recommends the use of the following Extentsions:
 
 <br>
 
 Versions to run the site locally and correctly:
+---
 
    * Gem 6.0.1
    * jekyll 4.3.2
@@ -14,6 +14,7 @@ Versions to run the site locally and correctly:
 <br>
 
 Editing the Style of the page or the site (Required):
+---
 
    * HTML & Css Support
    * Python
@@ -22,6 +23,7 @@ Editing the Style of the page or the site (Required):
 <br>
 
 See the files as seen on the main Website (Optional):
+---
 
    * Live Preview
    * Live Server
