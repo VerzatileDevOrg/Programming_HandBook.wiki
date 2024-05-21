@@ -11,7 +11,7 @@ The resource guides through the setup / steps required to Contribute to the repo
 In order to start Contributing please do the following:
 
 - [Setup](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Setup-For-Editing) (Downloading and Base setup to open project).
-- [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC))(Visual Studio Code)
+- [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)) (Visual Studio Code)
 - Page Setup & Information
 - Writing new Pages
 - Limitations
