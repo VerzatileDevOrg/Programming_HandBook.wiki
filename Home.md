@@ -1,3 +1,16 @@
-Welcome to the Programming_HandBook wiki!
+## Welcome to the Programming_HandBook wiki!
 
-The following wiki Talks about aspects of contribution, dependencies, know how functionalities and more..
+<br>
+
+The resource guides through the setup / steps required to Contribute to the repository through an IDE (Visual Studio Code)
+
+<br>
+
+In order to start Contributing please do the following:
+
+- [Setup](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Setup-For-Editing) Downloading and Base setup to open project.
+- Extentsions Used by Visual Studio Code (For ease of use).
+- Page Setup & Information
+- Writing new Pages
+- Limitations
+
