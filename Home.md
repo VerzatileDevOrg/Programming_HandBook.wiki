@@ -2,9 +2,8 @@
 
 Welcome to the Programming_HandBook wiki!
 
-<br>
-
-The resource guides through the setup / steps required to Contribute to the repository through an IDE (Visual Studio Code)
+   * The resource guides through the setup / steps required to Contribute to the repository.
+   * The Author uses an IDE (Visual Studio Code) to build and modify the website.
 
 <br>
 
