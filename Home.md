@@ -20,3 +20,7 @@ To Contribute please read the following:
 If any questions arise or wish to join the community Discord join [Here](https://discord.gg/yzDqzSgase)
 
 <br>
+
+If any questions arise please refer to the repository owner and maintainers:
+- VerzatileDev
+- JDSherbert
