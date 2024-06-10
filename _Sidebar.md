@@ -13,8 +13,6 @@
 [Extentsions](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC))
 
    * [Run the Website locally](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#run-the-website-locally)
-   * [Editing Style of Site / Page](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#editing-the-style-of-the-page-or-the-site-required)
-   * [Visualize website in a Browser](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Extentsions-(VSC)#see-the-files-as-seen-on-the-main-website-optional)
 
 
 [Page Setup & Information](https://github.com/VerzatileDevOrg/Programming_HandBook/wiki/Page-Setup-&-Information)
