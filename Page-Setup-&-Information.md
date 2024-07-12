@@ -67,6 +67,14 @@ has_children: false
 ## **parent:** (Name of the `.md` file 
 
    * An example `VersionControl.md` would reference it as `Version Control`, this lists the content into the navigation panel.
+   * In an instance where the file sits within the Root Folder structure such as "Doc" folder and its the first entry to it even if it is within a folder such as (Root -> MyFolder / MyFolder.md) The given .md first for the root does not require the use of Parent.
+
+As for example:
+
+![image](https://github.com/user-attachments/assets/1190e880-fa43-42b9-a629-8c1684417158)
+
+https://github.com/VerzatileDevOrg/Programming_HandBook/blob/main/docs/Concepts/Concepts.md?plain=1
+
 
 <br> 
 
