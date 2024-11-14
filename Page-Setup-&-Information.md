@@ -60,6 +60,9 @@ parent: Example2
    * Enable the following if the following content has a child and the `grand_parent` and `parent` is enabled to the ones before the current one it sits in.
    * Folder, folder.md, SecondFolder, secondfolder.md
 
+
+Not required from v1.0.2
+
 <br> 
 
 ## **parent:** (Name of the `.md` file 
@@ -85,6 +88,8 @@ https://github.com/VerzatileDevOrg/Programming_HandBook/blob/main/docs/Concepts/
    Note:
    - Please use these carefully and test them locally!
    - Grand Grand Parent (Currently not available). Referenced in issue https://github.com/VerzatileDevOrg/Programming_HandBook/issues/61
+
+Not required from v1.0.2
 
 ## **search_exclude:** (True / False)
 
