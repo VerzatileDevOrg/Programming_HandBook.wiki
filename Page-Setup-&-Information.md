@@ -16,7 +16,6 @@ parent: Example2
 
 <br> 
 
-title -> On top of the Page Hyperlink, Sidebar and the article (This has to be added manually as such " {{ page.title }} ")
 
 <br> 
 
