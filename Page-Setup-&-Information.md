@@ -11,8 +11,6 @@ layout: default
 title: Title
 nav_order: 1
 parent: Example2
-grand_parent: Example1
-has_children: false
 ---
 ```
 
