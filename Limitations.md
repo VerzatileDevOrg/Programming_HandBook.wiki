@@ -1,5 +1,3 @@
 Current limitations of the website:
 
-   - Site does not have " Child in Child in Child " Content, which means the use of `grand_grand_parent ` function can not be used.
-   - Templates for Page setup is missing.
-   - Content template for contributions is missing.
+   - Missing a generator for Pages, when a need .md file is opened it should automatically fill the page with an example content so that the developer wastes less time reading other articles and Wiki to do it instead.
