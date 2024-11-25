@@ -121,16 +121,70 @@ When publishing a new resource and writing the page yourself please remember to 
 ## First Page Example within the List:
 
 Layout -> Does not require changing and should remain as (default)
+
 Title -> This is important, that no other Title is the same as the current one as the title will be used to reference Itself on the next page as it becomes a parent as such (parent: Title ) for the page that is after it as for example (title: New Title)
+
 nav_order: (1 - 100) This is used for arrangement within the current list such as a folder named (example) and all the elements placed in it can be ordered based on it, 1 being 1st and 100 the last. If not defined it will be ordered and based by Alphabetical ordering!
+
 Parent -> Only required for any page after first if it has children. And requires the previous pages Name such as the (title: ... )
+
+For the following has_children (true / false), false will not show the next child in the list and true it will show it.
 
 ```
 ---
 layout: default
 title: Title
 nav_order: 1
-parent: Example2
+has_children: true
+---
+
+
+{{ page.title }}
+======================
+
+
+## Start of the Topic
+
+### Inner Topic
+
+#### Inner Topic's examples (And Such)
+
+
+{: .warning}
+Write content on the same line and seperate with a <br>
+Now it can be written here though not the next line over it.
+
+{: .note}
+Write your Note content here.
+
+{: .example}
+An example content here.
+
+---
+
+#### Author: Your Name
+#### Published: Date Published DD/MM/YY
+
+
+```
+
+## Second Page Example within the List:
+
+Layout -> default
+
+Title ->  Title2
+
+nav_order: 1
+
+Parent -> Title
+
+
+```
+---
+layout: default
+title: Title2
+nav_order: 1
+parent: Title
 ---
 
 
